@@ -393,7 +393,7 @@ html, body {
 .hidden { display: none !important; }
 
 /* ==========================================================================
-   7. WIDGET CHAT FLOTANTE (LEXI INTERFACE)
+   7. WIDGET CHAT FLOTANTE (LEXI INTERFACE - MESSENGER STYLE)
    ========================================================================== */
 #chat-widget-button {
     position: fixed;
@@ -444,12 +444,33 @@ html, body {
 #chat-close-btn { background: none; border: none; color: #777; font-size: 24px; cursor: pointer; line-height: 1; padding: 0; }
 #chat-close-btn:hover { color: #ff3333; }
 
-.chat { flex: 1; overflow-y: auto; padding: 15px; box-sizing: border-box; }
+.chat { flex: 1; overflow-y: auto; padding: 15px; display: flex; flex-direction: column; }
 .chat::-webkit-scrollbar { width: 4px; }
 .chat::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 4px; }
 
-.user { text-align: right; color: #ffffff; margin: 14px 0; font-weight: bold; font-size: 0.9rem;}
-.bot { color: #00e5ff; margin: 14px 0; line-height: 1.45; font-size: 0.88rem; }
+/* Burbujas tipo Messenger */
+.user { 
+    align-self: flex-end; 
+    background: #0084ff; 
+    color: white; 
+    margin: 8px 0; 
+    padding: 10px 15px; 
+    border-radius: 18px 18px 4px 18px; 
+    max-width: 80%; 
+    font-weight: bold; 
+    font-size: 0.9rem; 
+}
+.bot { 
+    align-self: flex-start; 
+    background: #333333; 
+    color: #e0e0e0; 
+    margin: 8px 0; 
+    padding: 10px 15px; 
+    border-radius: 18px 18px 18px 4px; 
+    max-width: 80%; 
+    border-left: 4px solid #00e5ff; 
+    font-size: 0.88rem; 
+}
 
 .chat-widget-footer { 
     display: flex; 

@@ -31,62 +31,14 @@ function save() {
    2. BASE DE DATOS MAESTRA DE PRODUCTOS (CON TUS IMÁGENES REALES)
    ========================================================================== */
 const products = [
-    { 
-        id: 1, 
-        name: "Laptop Gamer RTX 4050", 
-        price: 1200, 
-        keywords: ["laptop", "gamer", "computadora", "rtx", "4050", "4060", "portatil", "pc", "compu", "video", "nvidia", "lenovo", "loq", "core i7"],
-        img: "image_2409e2.png" 
-    },
-    { 
-        id: 2, 
-        name: "Laptop Office Pro", 
-        price: 600, 
-        keywords: ["laptop", "office", "oficina", "computadora", "trabajo", "portatil", "compu", "estudio", "tareas", "ryzen", "excel", "hp", "core i5", "windows 11"],
-        img: "image_240944.jpg" 
-    },
-    { 
-        id: 3, 
-        name: "Audifonos Samsung Buds 4 pro", 
-        price: 80, 
-        keywords: ["audifonos", "auriculares", "samsung", "buds", "buds 4 pro", "musica", "sonido", "bluetooth", "audio", "inalambrico", "pro", "bass", "cascos"], 
-        img: "image_240625.png" 
-    },
-    { 
-        id: 4, 
-        name: "Samsung Galaxy Watch 7", 
-        price: 150, 
-        keywords: ["reloj", "smartwatch", "samsung", "galaxy", "watch 7", "ultra", "inteligente", "hora", "pulsera", "deporte", "notificaciones", "apple", "fitness"], 
-        img: "image_24054b.png" 
-    },
-    { 
-        id: 5, 
-        name: "Air Jordan 4 Retro Black Cat", 
-        price: 60, 
-        keywords: ["zapatillas", "zapatos", "tennis", "urbanas", "calzado", "jordan", "air jordan", "black cat", "retro", "sneakers", "nike", "moda", "ropa", "street"], 
-        img: "image_1a2443.png" 
-    },
-    { 
-        id: 6, 
-        name: "Camisa Premium Algodón", 
-        price: 35, 
-        keywords: ["camisa", "ropa", "premium", "vestir", "polo", "elegante", "moda", "algodon", "lino", "manga"], 
-        img: "image_1a23a0.jpg" 
-    },
-    { 
-        id: 7, 
-        name: "Parlante Bluetooth Waterproof", 
-        price: 70, 
-        keywords: ["parlante", "altavoz", "bluetooth", "musica", "bocina", "audio", "inalambrico", "jbl", "go4", "waterproof", "exterior"], 
-        img: "image_1a2343.jpg" 
-    },
-    { 
-        id: 8, 
-        name: "Ipad Pro 12.9", 
-        price: 200, 
-        keywords: ["tablet", "ipad", "apple", "ipad pro", "pantalla", "dibujo", "videos", "portatil", "tactil", "android", "xiaomi", "netflix"], 
-        img: "image_1a203d.jpg" 
-    }
+    { id: 1, name: "Laptop Gamer RTX 4050", price: 1200, keywords: ["laptop", "gamer", "computadora", "rtx", "4050", "4060", "portatil", "pc", "compu", "video", "nvidia", "lenovo", "loq", "core i7"], img: "image_2409e2.png" },
+    { id: 2, name: "Laptop Office Pro", price: 600, keywords: ["laptop", "office", "oficina", "computadora", "trabajo", "portatil", "compu", "estudio", "tareas", "ryzen", "excel", "hp", "core i5", "windows 11"], img: "image_240944.jpg" },
+    { id: 3, name: "Audifonos Samsung Buds 4 pro", price: 80, keywords: ["audifonos", "auriculares", "samsung", "buds", "buds 4 pro", "musica", "sonido", "bluetooth", "audio", "inalambrico", "pro", "bass", "cascos"], img: "image_240625.png" },
+    { id: 4, name: "Samsung Galaxy Watch 7", price: 150, keywords: ["reloj", "smartwatch", "samsung", "galaxy", "watch 7", "ultra", "inteligente", "hora", "pulsera", "deporte", "notificaciones", "apple", "fitness"], img: "image_24054b.png" },
+    { id: 5, name: "Air Jordan 4 Retro Black Cat", price: 60, keywords: ["zapatillas", "zapatos", "tennis", "urbanas", "calzado", "jordan", "air jordan", "black cat", "retro", "sneakers", "nike", "moda", "ropa", "street"], img: "image_1a2443.png" },
+    { id: 6, name: "Camisa Premium Algodón", price: 35, keywords: ["camisa", "ropa", "premium", "vestir", "polo", "elegante", "moda", "algodon", "lino", "manga"], img: "image_1a23a0.jpg" },
+    { id: 7, name: "Parlante Bluetooth Waterproof", price: 70, keywords: ["parlante", "altavoz", "bluetooth", "musica", "bocina", "audio", "inalambrico", "jbl", "go4", "waterproof", "exterior"], img: "image_1a2343.jpg" },
+    { id: 8, name: "Ipad Pro 12.9", price: 200, keywords: ["tablet", "ipad", "apple", "ipad pro", "pantalla", "dibujo", "videos", "portatil", "tactil", "android", "xiaomi", "netflix"], img: "image_1a203d.jpg" }
 ];
 
 /* ==========================================================================
@@ -104,17 +56,17 @@ const shoppingPages = {
    ========================================================================== */
 const botPhrases = {
     greetings: [
-        "¡Hola! Qué gusto saludarte. Mi núcleo operativo está listo.",
-        "Sistemas en línea. Bienvenido al terminal interactivo de Lexi AI.",
-        "Estableciendo canal de comunicación... ¡Buenas! ¿Cómo puedo asistirte hoy?",
+        "Hola, qué gusto saludarte. Mi sistema operativo está listo.",
+        "Sistemas en línea. Bienvenido al terminal interactivo de Lexi.",
+        "Estableciendo canal de comunicación... Buenas, ¿cómo puedo asistirte hoy?",
         "Conexión segura establecida. Soy Lexi, tu analista y asistente virtual."
     ],
     annotations: [
-        "¡Está bien! Procesé tu instrucción de inmediato. ",
-        "Ya quedó listo. La base de datos local ha sido actualizada. ",
-        "¡Ya! Entendido. Registro modificado con éxito. ",
-        "¡De una! Modificación ejecutada en tiempo real. ",
-        "Excelente decisión, procedo a registrarlo. "
+        "Está bien, procesé tu instrucción de inmediato.",
+        "Ya quedó listo. La base de datos local ha sido actualizada.",
+        "Entendido. Registro modificado con éxito.",
+        "Modificación ejecutada en tiempo real.",
+        "Excelente decisión, procedo a registrarlo."
     ]
 };
 
@@ -141,7 +93,6 @@ function loadProductsToStore() {
     const grid = document.getElementById("products-grid");
     if (!grid) return; 
     
-    // Renderizado optimizado con la etiqueta img dinámica vinculada al array maestro
     grid.innerHTML = products.map(p => {
         const imagenHtml = p.img 
             ? `<img src="${p.img}" alt="${p.name}" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; border: 1px solid rgba(255,255,255,0.05);">` 
@@ -197,8 +148,7 @@ function renderCart() {
     if (cart.length === 0) {
         list.innerHTML = `
             <div class="empty-cart-ghost">
-                <div class="ghost-icon">🛒</div>
-                <p style="margin:0;">Tu carrito está vacío<br><span style="font-size: 0.75rem; color: #00e5ff;">¡Añade algo para activarlo!</span></p>
+                <p style="margin:0;">Tu carrito está vacío<br><span style="font-size: 0.75rem; color: #00e5ff;">Añade algo para activarlo.</span></p>
             </div>
         `;
         const checkoutBlock = document.getElementById("checkout-block");
@@ -280,7 +230,7 @@ function confirmYapePayment() {
     const opCode = codeInput ? codeInput.value.trim() : "";
 
     if (!opCode) {
-        alert("Por favor, ingresa el número de operación para verificar tu Yape.");
+        alert("Por favor, ingresa el número de operación de tu Yape.");
         return;
     }
 
@@ -317,7 +267,7 @@ function payWithDetails(method) {
     brain.purchaseHistory.push(newOrder);
     save();
 
-    alert(`🎉 ¡Compra exitosa!\n\nTu orden [IES-${newOrder.id}] ha sido procesada correctamente.\nEl reparto se dirigirá a: ${clientAddress}.\n¡Gracias por tu preferencia en Innovación Elite en Sistemas!`);
+    alert(`Compra exitosa.\n\nTu orden [IES-${newOrder.id}] ha sido procesada correctamente.\nEl reparto se dirigirá a: ${clientAddress}.\nGracias por tu preferencia en Innovación Elite en Sistemas.`);
     
     cart = [];
     total = 0;
@@ -354,15 +304,15 @@ function initBotGreeting() {
     const chat = document.getElementById("chat");
     const username = brain.name || "Usuario del Sistema";
     if (chat && chat.children.length === 0) {
-        chat.innerHTML = `<div class="bot">🤖 **[SISTEMA CORE OPERACIONAL DE LEXI AI - ONLINE]**<br><br>
-        Estimado/a **${username}**, te doy la bienvenida formal al asistente virtual inteligente desarrollado bajo los estándares del proyecto corporativo de **Innovación Elite en Sistemas**.<br><br>
-        Actualmente mi núcleo analítico tiene control absoluto sobre los siguientes submódulos funcionales:<br><br>
-        • 📈 **Módulo de Conectividad:** Monitoreo de latencia, ping y estado del servidor central. *(Escribe: 'Cómo están las redes')*<br>
-        • 📋 **Módulo Estadístico:** Tracking detallado e histórico de tus comprobantes de pago locales. *(Escribe: 'Historial de registros')*<br>
-        • 🕒 **Módulo de Auditoría Temporal:** Registro de relojes locales y cronometrado exacto de sesión. *(Escribe: 'Ver tiempo activo')*<br>
-        • 🌐 **Módulo de Enlace Remoto:** Consulta, análisis y redirección a plataformas como Amazon, Shein, Temu y Mercado Libre. *(Escribe: 'Cuéntame sobre Amazon')*<br>
-        • 🛒 **Módulo de Ventas Automatizado:** Inyección directa de productos al inventario del carrito mediante lenguaje natural. *(Escribe: 'Ponme una Laptop Gamer')*<br><br>
-        Redacta tu consulta en la línea de comandos inferior para procesar la petición.</div>`;
+        chat.innerHTML = `<div class="bot">[SISTEMA CORE OPERACIONAL DE LEXI - ONLINE]<br><br>
+        Estimado/a ${username}, te doy la bienvenida al asistente virtual inteligente desarrollado por Innovación Elite en Sistemas.<br><br>
+        Tengo control sobre los siguientes submódulos:<br><br>
+        - Módulo de Conectividad: Estado del servidor. (Escribe: 'Cómo están las redes')<br>
+        - Módulo Estadístico: Historial de pagos. (Escribe: 'Historial de registros')<br>
+        - Módulo de Auditoría: Tiempo de sesión. (Escribe: 'Ver tiempo activo')<br>
+        - Módulo de Enlace Remoto: Consulta de plataformas. (Escribe: 'Cuéntame sobre Amazon')<br>
+        - Módulo de Ventas: Gestión de productos. (Escribe: 'Ponme una Laptop Gamer')<br><br>
+        Redacta tu consulta en la línea de comandos.</div>`;
     }
 }
 
@@ -391,47 +341,55 @@ function sendMessage() {
         let r = "";
         const foundProduct = findProductSmart(cleanText);
 
-        if (/sistema|redes|conexion|estado|conectate|servidor|ping|latencia|servidores/i.test(cleanText)) {
-            const randomPing = Math.floor(Math.random() * 28) + 6;
-            r = `🌐 **Módulo de Monitoreo de Red e Infraestructura (IES Core):**<br>
-            • **Estado del Servidor:** OPERACIONAL 🟢<br>
-            • **Latencia de Conexión (Ping):** ${randomPing}ms<br>
-            • **Diagnóstico:** Los canales digitales operan al 100% de capacidad de carga.`;
+        if (/gracias/i.test(cleanText)) {
+            r = "De nada es un placer estar a su servicio 😊.";
         }
-
+        else if (/quienes son|quienes son ustedes/i.test(cleanText)) {
+            r = "Hola, por ahora no te puedo decir quién soy, pero mis desarrolladores los puedes encontrar en el apartado de \"Sistema\"";
+        }
+        else if (/hola|buenos dias|buenas tardes|buenas noches|que tal|como estas/i.test(cleanText)) {
+            r = `Hola ${username}. Mi sistema operativo está en línea a tu disponibilidad. ¿Qué deseas consultar hoy?😊`;
+        }
+        else if (/hasta que hora atiendes|horario|cuando cierras|atencion/i.test(cleanText)) {
+            r = "Módulo de Operatividad: Innovación Elite en Sistemas opera 24/7. No tengo horas de cierre, siempre estoy disponible para tus procesos.";
+        }
+        else if (/sistema|redes|conexion|estado|conectate|servidor|ping|latencia|servidores/i.test(cleanText)) {
+            const randomPing = Math.floor(Math.random() * 28) + 6;
+            r = `Módulo de Monitoreo de Red e Infraestructura (IES Core):<br>
+            - Estado del Servidor: OPERACIONAL<br>
+            - Latencia de Conexión: ${randomPing}ms<br>
+            - Diagnóstico: Los canales digitales operan al 100% de capacidad.`;
+        }
         else if (/hora|fecha|dia|tiempo|transcurrido|duracion|reloj|calendario|cuanto llevo/i.test(cleanText)) {
             const elapsedSeconds = Math.floor((Date.now() - brain.sessionStart) / 1000);
             const mins = Math.floor(elapsedSeconds / 60);
             const secs = elapsedSeconds % 60;
             
-            r = `🕒 **Auditoría Cronométrica del Sistema:**<br>
-            • **Calendario Actual:** ${new Date().toLocaleDateString()}<br>
-            • **Reloj de Servidor:** ${new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}<br>
-            • **Tiempo de Actividad Reciente:** ${mins} minutos y ${secs} segundos.`;
+            r = `Auditoría Cronométrica del Sistema:<br>
+            - Calendario Actual: ${new Date().toLocaleDateString()}<br>
+            - Reloj de Servidor: ${new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}<br>
+            - Tiempo de Actividad Reciente: ${mins} minutos y ${secs} segundos.`;
         }
-
         else if (/registro|historial|compras anteriores|que compre|mis compras|ordenes|pedidos|boletas|factura/i.test(cleanText)) {
             if (!brain.purchaseHistory || brain.purchaseHistory.length === 0) {
-                r = `📋 **Historial Analítico de Órdenes:** Hola, ${username}. La base de datos local se encuentra vacía. No he detectado transacciones finalizadas en este terminal.`;
+                r = `Historial Analítico de Órdenes: Hola, ${username}. La base de datos local se encuentra vacía.`;
             } else {
-                r = `📋 **Historial de Registros Comerciales Encontrados (${brain.purchaseHistory.length}):**<br>────────────────<br>`;
+                r = `Historial de Registros Comerciales (${brain.purchaseHistory.length}):<br>────────────────<br>`;
                 brain.purchaseHistory.forEach((order, index) => {
-                    r += `📦 **Registro #${index + 1} - Factura ID: [IES-${order.id}]**<br>
-                    • **Fecha:** ${order.fecha} a las ${order.hora}<br>
-                    • **Titular:** ${order.usuario || 'No registrado'}<br>
-                    • **Destino:** ${order.direccion || 'No registrada'}<br>
-                    • **Pasarela:** Liquidado vía ${order.metodoPago}<br>
-                    • **Monto Neto Consolidado:** **$${order.monto}**<br>────────────────<br>`;
+                    r += `Registro #${index + 1} - Factura ID: [IES-${order.id}]<br>
+                    - Fecha: ${order.fecha} a las ${order.hora}<br>
+                    - Titular: ${order.usuario || 'No registrado'}<br>
+                    - Destino: ${order.direccion || 'No registrada'}<br>
+                    - Pasarela: Liquidado vía ${order.metodoPago}<br>
+                    - Monto Neto: $${order.monto}<br>────────────────<br>`;
                 });
             }
         }
-
         else if (cleanText.includes("tienda") || cleanText.includes("catalogo") || cleanText.includes("ver productos")) { 
             go("store"); 
-            let stockList = products.map(p => `• 📦 **${p.name}** — Costo: \`$${p.price}\``).join("<br>");
-            r = `🛍️ **Controlador de Navegación e Inventario Local:**<br>¡Acción ejecutada con éxito! He desplazado la interfaz hacia el **Catálogo Principal**.<br><br>📊 **STOCK:**<br>${stockList}`; 
+            let stockList = products.map(p => `• ${p.name} — Costo: $${p.price}`).join("<br>");
+            r = `Controlador de Navegación:<br>He desplazado la interfaz hacia el Catálogo Principal.<br><br>STOCK:<br>${stockList}`; 
         }
-
         else if (/amazon|shein|temu|mercado libre/i.test(cleanText)) {
             let key = "";
             if (cleanText.includes("amazon")) key = "amazon";
@@ -442,41 +400,33 @@ function sendMessage() {
             if (key && shoppingPages[key]) {
                 const site = shoppingPages[key];
                 window.open(site.url); 
-                r = `🌐 **Enlaces Remotos:** He abierto la pestaña oficial de **${site.name}**. Link directo: <a href="${site.url}" target="_blank" style="color: #00e5ff; text-decoration: underline;">${site.url}</a>.<br><br>📝 <b>Descripción:</b> ${site.desc}`;
+                r = `Enlaces Remotos: He abierto la pestaña de ${site.name}.<br><br>Descripción: ${site.desc}`;
             }
         }
-
         else if (["agrega", "añade", "comprar", "quiero", "ponlo", "esta bien", "ya", "ok", "dale", "ponme"].some(word => cleanText.includes(word))) {
             if (foundProduct) {
                 add(foundProduct.name, foundProduct.price);
-                r = `🛒 ${getRandomElement(botPhrases.annotations)} Sincronizé **${foundProduct.name}** a tu carrito. Total acumulado: **$${total}**.`;
+                r = `${getRandomElement(botPhrases.annotations)} Sincronizé ${foundProduct.name} a tu carrito. Total acumulado: $${total}.`;
             } else {
-                r = `🛒 **Módulo de Carrito:** Por favor, especifica un producto válido de la tienda para cargarlo al sistema.`;
+                r = "Módulo de Carrito: Por favor, especifica un producto válido de la tienda.";
             }
         }
-
         else {
-            r = `🤖 **Lexi AI Core:** Entrada recibida. Si deseas finalizar la transacción actual, puedes usar el formulario dinámico desplegado en el panel de control de la orden.`;
+            r = "Lexi AI Core: Entrada recibida. Contáctanos ahora para responderle en una consulta personal.";
         }
 
-        chat.innerHTML += `<div class="bot">🤖 ${r}</div>`;
+        chat.innerHTML += `<div class="bot">${r}</div>`;
         chat.scrollTop = chat.scrollHeight;
     }, 450);
 }
 
-/* ==========================================================================
-   8. ENLACE AUTOMÁTICO DE EVENTOS Y ARRANQUE SEGURO
-   ========================================================================== */
 document.addEventListener("DOMContentLoaded", () => {
     loadProductsToStore(); 
     renderCart();
-
     const startButton = document.getElementById("startBtn");
     if (startButton) startButton.onclick = startApp;
-
     const sendButton = document.getElementById("sendBtn");
     if (sendButton) sendButton.onclick = sendMessage;
-
     const userInput = document.getElementById("userInput");
     if (userInput) {
         userInput.addEventListener("keypress", (e) => {
